@@ -1,5 +1,5 @@
-import Header from "@/components/ui/landing/Header";
-import Footer from "@/components/ui/layout/Footer";
+import Header from "@/components/landing/Header";
+import Footer from "@/components/layout/Footer";
 import { Metadata } from "next";
 import React from "react";
 
