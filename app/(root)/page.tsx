@@ -1,15 +1,16 @@
 import HeroSection from "@/components/landing/hero";
-import AIInput_01 from "@/components/snipkit-ui/ai-input/ai-input-01";
-import AIInput_02 from "@/components/snipkit-ui/ai-input/ai-input-02";
-import AIInput_03 from "@/components/snipkit-ui/ai-input/ai-input-03";
-import AIInput_04 from "@/components/snipkit-ui/ai-input/ai-input-04";
-import AIInput_05 from "@/components/snipkit-ui/ai-input/ai-input-05";
-import AIInput_06 from "@/components/snipkit-ui/ai-input/ai-input-06";
-import AIInput_07 from "@/components/snipkit-ui/ai-input/ai-input-07";
-import AIInput_08 from "@/components/snipkit-ui/ai-input/ai-input-08";
-import AIInput_09 from "@/components/snipkit-ui/ai-input/ai-input-09";
-import AIInput_10 from "@/components/snipkit-ui/ai-input/ai-input-10";
+// import AIInput_01 from "@/components/snipkit-ui/ai-input/ai-input-01";
+// import AIInput_02 from "@/components/snipkit-ui/ai-input/ai-input-02";
+// import AIInput_03 from "@/components/snipkit-ui/ai-input/ai-input-03";
+// import AIInput_04 from "@/components/snipkit-ui/ai-input/ai-input-04";
+// import AIInput_05 from "@/components/snipkit-ui/ai-input/ai-input-05";
+// import AIInput_06 from "@/components/snipkit-ui/ai-input/ai-input-06";
+// import AIInput_07 from "@/components/snipkit-ui/ai-input/ai-input-07";
+// import AIInput_08 from "@/components/snipkit-ui/ai-input/ai-input-08";
+// import AIInput_09 from "@/components/snipkit-ui/ai-input/ai-input-09";
+// import AIInput_10 from "@/components/snipkit-ui/ai-input/ai-input-10";
 import Alert_01 from "@/components/snipkit-ui/alert/alert-01";
+import Btn_01 from "@/components/snipkit-ui/buttons/btn-01";
 
 export default function Home() {
   return (
@@ -18,9 +19,11 @@ export default function Home() {
       <HeroSection /> 
     </div>
 
+    <Btn_01 />
+
     <Alert_01 />
 
-    <AIInput_01 />
+    {/* <AIInput_01 />
     <AIInput_02 />
     <AIInput_03 />
     <AIInput_04 />
@@ -29,7 +32,7 @@ export default function Home() {
     <AIInput_07 />
     <AIInput_08 />
     <AIInput_09 />
-    <AIInput_10 />
+    <AIInput_10 /> */}
     </main>
   );
 }
