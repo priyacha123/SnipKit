@@ -11,6 +11,7 @@ import HeroSection from "@/components/landing/hero";
 // import AIInput_10 from "@/components/snipkit-ui/ai-input/ai-input-10";
 import Alert_01 from "@/components/snipkit-ui/alert/alert-01";
 import Btn_01 from "@/components/snipkit-ui/buttons/btn-01";
+import Card_01 from "@/components/snipkit-ui/card/card-01";
 
 export default function Home() {
   return (
@@ -22,6 +23,8 @@ export default function Home() {
     <Btn_01 />
 
     <Alert_01 />
+
+    <Card_01 />
 
     {/* <AIInput_01 />
     <AIInput_02 />
